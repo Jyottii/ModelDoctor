@@ -1,0 +1,8 @@
+{
+    "project_name": "ModelDoctor",
+    "version": "0.1.0",
+    "objective": "LLM Failure Detection, Classification and Root Cause Analysis",
+    "random_seed": 42,
+    "development_environment": "Google Colab",
+    "created_at_utc": "2026-12-01T15:40:35.760063+00:00"
+}

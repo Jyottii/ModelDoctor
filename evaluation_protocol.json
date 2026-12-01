@@ -1,0 +1,13 @@
+{
+  "project": "ModelDoctor",
+  "evaluation_stage": "Final untouched test evaluation",
+  "classifier": "Balanced Logistic Regression",
+  "regularization_C": 0.1,
+  "features": "Independent question and response word + character TF-IDF",
+  "calibration": "Platt scaling using training-only OOF predictions",
+  "threshold": 0.22727272727272724,
+  "threshold_selection": "Median of 200 training OOF bootstrap-optimal thresholds",
+  "test_used_for_model_selection": false,
+  "test_used_for_threshold_selection": false,
+  "random_seed": 42
+}

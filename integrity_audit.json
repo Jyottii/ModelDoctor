@@ -1,0 +1,113 @@
+{
+    "total_source_files": 15,
+    "raw_record_count": 97039,
+    "file_integrity": [
+        {
+            "file": "data/dialogue_data.json",
+            "records": 10000,
+            "unique_records": 10000,
+            "within_file_duplicates": 0
+        },
+        {
+            "file": "data/general_data.json",
+            "records": 4507,
+            "unique_records": 4507,
+            "within_file_duplicates": 0
+        },
+        {
+            "file": "data/qa_data.json",
+            "records": 10000,
+            "unique_records": 10000,
+            "within_file_duplicates": 0
+        },
+        {
+            "file": "data/summarization_data.json",
+            "records": 10000,
+            "unique_records": 10000,
+            "within_file_duplicates": 0
+        },
+        {
+            "file": "generation/cnndm.json",
+            "records": 11489,
+            "unique_records": 11487,
+            "within_file_duplicates": 2
+        },
+        {
+            "file": "generation/dialogue/dialogue_multi-turn_data.json",
+            "records": 10000,
+            "unique_records": 10000,
+            "within_file_duplicates": 0
+        },
+        {
+            "file": "generation/dialogue/dialogue_multi-turn_instruction.json",
+            "records": 15,
+            "unique_records": 12,
+            "within_file_duplicates": 3
+        },
+        {
+            "file": "generation/dialogue/dialogue_one-turn_data.json",
+            "records": 10000,
+            "unique_records": 10000,
+            "within_file_duplicates": 0
+        },
+        {
+            "file": "generation/qa/qa_multi-turn_data.json",
+            "records": 500,
+            "unique_records": 500,
+            "within_file_duplicates": 0
+        },
+        {
+            "file": "generation/qa/qa_multi-turn_instruction.json",
+            "records": 19,
+            "unique_records": 19,
+            "within_file_duplicates": 0
+        },
+        {
+            "file": "generation/qa/qa_one-turn_data.json",
+            "records": 500,
+            "unique_records": 500,
+            "within_file_duplicates": 0
+        },
+        {
+            "file": "generation/summarization/summarization_multi-turn_data.json",
+            "records": 10000,
+            "unique_records": 10000,
+            "within_file_duplicates": 0
+        },
+        {
+            "file": "generation/summarization/summarization_multi-turn_instruction.json",
+            "records": 9,
+            "unique_records": 7,
+            "within_file_duplicates": 2
+        },
+        {
+            "file": "generation/summarization/summarization_one-turn_data.json",
+            "records": 10000,
+            "unique_records": 10000,
+            "within_file_duplicates": 0
+        },
+        {
+            "file": "evaluation/qa/qa_gpt-3.5-turbo_result.json",
+            "records": 10000,
+            "unique_records": 9998,
+            "within_file_duplicates": 2
+        }
+    ],
+    "general_label_distribution": {
+        "no": 3692,
+        "yes": 815
+    },
+    "general_missing_values": {
+        "ID": 0,
+        "user_query": 0,
+        "chatgpt_response": 0,
+        "hallucination": 0,
+        "hallucination_spans": 0
+    },
+    "qa_missing_values": {
+        "knowledge": 0,
+        "question": 0,
+        "right_answer": 0,
+        "hallucinated_answer": 0
+    }
+}

@@ -1,0 +1,33 @@
+# Raw datasets and local working data
+data/
+*.jsonl
+
+# Model binaries and checkpoints
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.h5
+*.safetensors
+
+# Temporary files
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
+
+# Credentials
+.env
+.env.*
+credentials.json
+token.json
+secrets.json
+service-account.json
+*.pem
+*.key
+
+# Do not publish local Git metadata
+.git/
