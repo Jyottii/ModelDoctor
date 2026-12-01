@@ -207,40 +207,29 @@ agreement statistic is claimed.
 - Google Colab
 - Google Drive
 
+
 ## Project structure
 
 ```text
 ModelDoctor/
-│
-├── data/
-│   ├── raw/
-│   ├── processed/
-│   │   └── primary_benchmark/
-│   └── annotated/
-│
-├── notebooks/
-│   └── ModelDoctor_Development.ipynb
-│
-├── models/
-│
-├── experiments/
-│   ├── baseline_models/
-│   ├── word_char_experiment/
-│   ├── separate_query_response/
-│   ├── feature_ablation/
-│   ├── regularisation_svm/
-│   ├── calibration_analysis/
-│   ├── oof_calibration/
-│   └── threshold_stability/
-│
-├── results/
-│   ├── model_selection/
-│   └── final_test_evaluation/
-│
-├── reports/
-│   └── MODELDOCTOR_FINAL_TECHNICAL_REPORT.md
-│
-└── documentation/
+├── README.md
+├── .gitignore
+├── PUBLICATION_NOTES.md
+├── ModelDoctor_Reproducibility.ipynb
+├── MODELDOCTOR_FINAL_TECHNICAL_REPORT.md
+├── final_test_confusion_matrix.png
+├── classification_report.csv
+├── complete_validation_leaderboard.csv
+├── confusion_matrix.csv
+├── evaluation_protocol.json
+├── final_test_metrics.json
+├── test_error_type_summary.csv
+├── test_probability_band_summary.csv
+├── environment_report.json
+├── integrity_audit.json
+├── notebook_validation.json
+├── reproducibility_notebook_audit.json
+└── project_config.json
 ```
 
 ## Reproducing the project
@@ -304,10 +293,11 @@ Developed as a machine-learning and AI evaluation portfolio project.
 Understanding why they happen is the real objective.*
 
 
+
 ## Reproducibility and Results
 
-- [Open the reproducibility notebook](notebooks/ModelDoctor_Reproducibility.ipynb)
-- [Read the final technical report](reports/MODELDOCTOR_FINAL_TECHNICAL_REPORT.md)
+- [Open the reproducibility notebook](ModelDoctor_Reproducibility.ipynb)
+- [Read the final technical report](MODELDOCTOR_FINAL_TECHNICAL_REPORT.md)
 
 The notebook documents the benchmark construction, experiments, calibration,
 threshold selection, and final locked test evaluation. The raw dataset is not
@@ -315,4 +305,4 @@ included in this repository.
 
 ### Final Test Confusion Matrix
 
-![ModelDoctor final test confusion matrix](results/figures/final_test_confusion_matrix.png)
+![ModelDoctor final test confusion matrix](final_test_confusion_matrix.png)
